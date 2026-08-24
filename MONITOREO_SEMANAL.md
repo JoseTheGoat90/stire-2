@@ -37,7 +37,7 @@
 - [x] [Frontend - Equipo STIRE]: Interfaz Next.js 16 + React 19 (App Router) con las 16 rutas funcionales para los tres roles (admin, docente, estudiante) más el chat del Tutor IA, incluyendo layout estándar (`DashboardLayout.tsx` + `Sidebar.tsx`) y cliente HTTP centralizado (`frontend/src/lib/api.ts`).
 - [x] [Diseño Instruccional - Equipo STIRE]: Documentación técnica y funcional consolidada en `docs/` (visión funcional, arquitectura DDD/MER, flujos de negocio, motores de evaluación/tutor, estándares de seguridad).
 - [x] [Equipo STIRE - Sesión Claude Code]: Avance de MODESEC Fase II — Diseño Multimedial (`docs/05_MODESEC_FASE_II.md`), derivado de la jerarquía académica real y de los componentes de interfaz existentes.
-- [x] [Equipo STIRE - Sesión Claude Code]: Pitch en inglés de 60 segundos con guión, fonética y prompt ROCAS documentado (`docs/PITCH_EN.md`).
+- [x] [Equipo STIRE - Sesión Claude Code]: Pitch en inglés de 60 segundos con guión, fonética y prompt ROCAS documentado (`docs/PITCH_EN.md`) — reenfocado, a petición del equipo, como pitch de avance de sprint sobre los entregables reales de esta semana en lugar de pitch de producto.
 - [ ] [PENDIENTE: Equipo]: Verificar en clase presencial si algún otro entregable de la guía de Clase 02 quedó fuera del alcance de esta bitácora.
 
 ### 2.2 Evidencia de Ingeniería de Prompts
@@ -61,10 +61,13 @@ lo cual se documentó como cuello de botella real (ver §3).
 
 #### Prompt 2 — Generación de `docs/PITCH_EN.md` (Entregable 3)
 
-Documentado en detalle, **incluyendo sus dos iteraciones** (borrador inicial de ~118 palabras
-fuera de rango, y refinamiento a 132 palabras con tabla fonética y pautas de lenguaje corporal),
-directamente en `docs/PITCH_EN.md` §4 — no se duplica aquí para evitar desincronización entre
-ambos documentos. Ver [`docs/PITCH_EN.md`](./docs/PITCH_EN.md#4-evidencia-del-prompt-rocas-y-sus-iteraciones).
+Documentado en detalle, **incluyendo sus tres iteraciones** (borrador inicial de ~118 palabras
+fuera de rango; refinamiento a 132 palabras con tabla fonética y pautas de lenguaje corporal; y
+una tercera iteración real, disparada por retroalimentación directa del equipo, que reescribió
+el guión de "pitch de producto STIRE" a "pitch de avance de sprint" sobre los entregables
+efectivamente trabajados esta semana), directamente en `docs/PITCH_EN.md` §4 — no se duplica
+aquí para evitar desincronización entre ambos documentos. Ver
+[`docs/PITCH_EN.md`](./docs/PITCH_EN.md#4-evidencia-del-prompt-rocas-y-sus-iteraciones).
 
 ---
 

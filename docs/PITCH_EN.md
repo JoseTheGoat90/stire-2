@@ -9,31 +9,37 @@ Estructura obligatoria en 4 bloques: **Hook (0–10s) · Problem (10–25s) · S
 (25–45s) · Tech Stack & CTA (45–60s)**. Marca de bloque incluida como comentario en el bloque de
 código para facilitar el ensayo con cronómetro.
 
+> **Enfoque de esta versión:** por decisión explícita del equipo, este pitch **no vende STIRE
+> como producto** — presenta el **avance real de esta semana de Clase 02**: los tres entregables
+> que se trabajaron (bitácora de monitoreo, diseño multimedial MODESEC Fase II, y este mismo
+> pitch), tal como quedaron documentados en el repositorio. Ver Iteración 3 en la sección 4 para
+> el prompt que produjo este cambio de enfoque.
+
 ```
 [HOOK — 0:00–0:10]
-Forty students in one classroom, one teacher — and by next week, most of
-them have forgotten sixty percent of what you taught.
+This week, STIRE's backend and frontend were solid — but three required
+deliverables for Class 02 didn't exist yet.
 
 [PROBLEM — 0:10–0:25]
-That's the feedback gap and the forgetting curve every algorithms
-classroom faces. Same content, same pace, same test for every student —
-while the teacher can't spot who's struggling until the exam already
-failed them.
+No weekly monitoring log, no multimedia design for the interface, and no
+English pitch to defend the project out loud. Without those, a great
+backend stays invisible — to the instructor, and to the team itself.
 
 [SOLUTION & VALUE PROP — 0:25–0:45]
-STIRE fixes this. It tracks real-time mastery on every submission,
-schedules spaced repetition with the SM-2 algorithm so reviews land right
-before forgetting hits, and gives every student a Socratic AI tutor —
-one that guides with questions and never just hands over the code.
+So this sprint we closed that gap. We wrote a monitoring log tracking
+roles, progress, and blockers. We designed MODESEC Phase Two: a content
+map, a standard window, seven-category window sheets, a visual metaphor,
+and a navigation map — all derived from the real code, not invented. And
+we wrote this pitch.
 
 [TECH STACK & CTA — 0:45–0:60]
-Built on NestJS, TypeORM, and MySQL, with a Docker-sandboxed judge engine
-for safe code execution and a Next.js frontend. STIRE turns forgetting
-into mastery — one adaptive review at a time. Let's talk.
+Using Claude Code and the ROCAS prompting method, iterated twice for
+precision. Three deliverables, zero invented features. Ask us anything
+about STIRE — we can back every claim with a line of code.
 ```
 
-**Conteo de palabras:** 132 palabras (dentro del rango 130–140 exigido).
-**Duración estimada:** 60 s a un ritmo de ~132 palabras/minuto, ritmo natural de presentación oral.
+**Conteo de palabras:** 140 palabras (dentro del rango 130–140 exigido, límite superior).
+**Duración estimada:** 60 s a un ritmo de ~140 palabras/minuto, ritmo natural de presentación oral.
 
 ---
 
@@ -45,36 +51,37 @@ aproximada, no IPA estricto, pensada para hispanohablantes presentando en inglé
 | Término | Pronunciación aproximada | Nota |
 |---|---|---|
 | **STIRE** | /staɪr/ — "stáir" (rima con *fire*, *wire*) | Es el nombre propio del producto; decirlo siempre igual, nunca deletreado. |
-| **NestJS** | /nɛst ˌdʒeɪ ˈɛs/ — "nest-yéi-ES" | Se pronuncia como tres partes: "nest" + "jay" + "ess". |
-| **TypeORM** | /taɪp ɔːrm/ — "táip-orm" | "ORM" se pronuncia como una sola sílaba, rima con *form* sin la F. |
-| **MySQL** | /maɪ ˈsiːkwəl/ — "mai-SÍ-kuel" | Se lee coloquialmente "My Sequel", no "My-Es-Cu-El". |
-| **SM-2** | /ˌɛs ˈɛm ˈtuː/ — "ES-EM-TÚ" | Deletrear letra por letra, luego el número. |
-| **Socratic** | /səˈkrætɪk/ — "so-KRÁ-tik" | El acento cae en la segunda sílaba, no en la primera. |
-| **Docker** | /ˈdɒkər/ — "DÓ-ker" | La O es corta, como en *dock*, no larga como en *dote*. |
-| **Next.js** | /nɛkst ˌdʒeɪ ˈɛs/ — "next-yéi-ES" | Igual patrón que "NestJS": nombre + "jay" + "ess". |
+| **Class 02** | /klæs ˈoʊ ˈtuː/ — "clas-óu-tú" | Se lee "Class Oh Two" (dígito por dígito), no "Class Twelve". |
+| **MODESEC** | /moʊˈdɛsɛk/ — "mo-DÉ-sek" | Se pronuncia como una sola palabra fluida, acento en la segunda sílaba, no deletreada. |
+| **ROCAS** | /ˈroʊkɑːs/ — "RÓU-kas" | Se lee como una palabra (no letra por letra); el acento cae en la primera sílaba. |
+| **Claude** | /klɔːd/ — "cloud" sin la U final, rima con *applaud* | Nombre propio de la herramienta de IA; nunca "cla-U-de". |
+| **Sprint** | /sprɪnt/ — "esprínt" | La S inicial se pronuncia junto con la P, sin vocal intermedia como en español. |
+| **Invented** | /ɪnˈvɛntɪd/ — "in-VÉN-tid" | Acento en la segunda sílaba; la terminación "-ed" suena como "id", no como "ed" fuerte. |
+| **Deliverables** | /dɪˈlɪvərəbəlz/ — "di-LÍ-ver-a-bulz" | Palabra larga y frecuente en el guión; ensayarla aparte antes de presentar. |
 
 ---
 
 ## 3. Pautas de Lenguaje Corporal (3 obligatorias)
 
-1. **Pausa y ceja levantada tras "forgotten sixty percent"** (final del Hook): una pausa de
-   medio segundo después del dato de impacto refuerza la sorpresa antes de pasar al bloque de
-   Problema — evita que el dato se "pierda" hablando rápido.
-2. **Gesto de conteo con los dedos (1-2-3) al nombrar los tres pilares** en el bloque de
-   Solución ("tracks real-time mastery... schedules spaced repetition... gives every student a
-   Socratic AI tutor"): ayuda visualmente a que la audiencia retenga que son exactamente tres
-   componentes, no una lista abierta.
-3. **Contacto visual directo + leve sonrisa en "Let's talk"** (cierre): transforma el CTA en una
-   invitación personal en lugar de una frase leída, y marca claramente el final del minuto para
-   quien esté cronometrando.
+1. **Gesto de tres dedos en "three required deliverables"** (Hook) y repetirlo idéntico en
+   "Three deliverables, zero invented features" (cierre del último bloque): el mismo gesto
+   numérico abre y cierra el pitch, dándole un arco visual coherente de 60 segundos.
+2. **Palma abierta y gesto de "cerrar un círculo" en "closed that gap"** (inicio del bloque de
+   Solución): un gesto de las dos manos uniéndose visualiza literalmente que la brecha del
+   Problema quedó resuelta, justo en el cambio de tono de la presentación.
+3. **Ritmo más lento y contacto visual directo en "not invented"** (bloque de Solución): bajar
+   la velocidad y sostener la mirada en esa frase específica comunica la seriedad de la promesa
+   de honestidad documental, el argumento central de credibilidad del pitch.
 
 ---
 
 ## 4. Evidencia del Prompt ROCAS y sus Iteraciones
 
-Conforme a la rúbrica (20 % de la nota depende de esta evidencia), se documentan **dos
+Conforme a la rúbrica (20 % de la nota depende de esta evidencia), se documentan **tres
 iteraciones** del prompt usado con Claude Code para generar y refinar este pitch — no solo la
-versión final.
+versión final. La Iteración 3 no fue planeada de antemano: surgió de una corrección real del
+equipo después de revisar el borrador de las Iteraciones 1 y 2, lo cual se documenta tal cual
+ocurrió, como exige la rúbrica.
 
 ### Iteración 1 — Prompt inicial (generación del borrador)
 
@@ -100,10 +107,25 @@ pautas de lenguaje corporal (esos elementos no se habían pedido aún en esta it
 | **A — Acción** | 1) Expande específicamente el bloque de Solución para nombrar los tres pilares de forma explícita y enumerable. 2) Recalcula el conteo de palabras por bloque contra el ritmo objetivo (~2.2–2.3 palabras/segundo). 3) Genera una tabla de pronunciación aproximada (no IPA estricto) solo para los términos que un hispanohablante probablemente pronuncie mal: nombre del producto, stack técnico y sigla del algoritmo. 4) Propón exactamente 3 pautas de lenguaje corporal, cada una anclada a un momento específico del guión (no genéricas). |
 | **S — Salida** | Actualizar el documento Markdown existente agregando la tabla de pronunciación y la lista de pautas de lenguaje corporal, conservando el guión en bloque de código y el conteo de palabras. |
 
-**Resultado obtenido (resumen):** el guión final de 132 palabras (dentro de 130–140), con el
-bloque de Solución expandido para enumerar explícitamente los tres pilares, más la tabla
-fonética de 8 términos y las 3 pautas de lenguaje corporal ancladas a momentos concretos del
-guión — el contenido que se documenta en las secciones 1 a 3 de este archivo.
+**Resultado obtenido (resumen):** el guión de 132 palabras (dentro de 130–140), con el bloque de
+Solución expandido para enumerar explícitamente los tres pilares, más la tabla fonética de 8
+términos y las 3 pautas de lenguaje corporal ancladas a momentos concretos del guión. Este fue
+el resultado que se presentó al equipo para revisión.
+
+### Iteración 3 — Corrección de enfoque (pitch de producto → pitch de sprint)
+
+| Letra | Contenido del prompt |
+|---|---|
+| **R — Rol** | Mismo Redactor de Pitches Técnicos, sumando el rol de Reportero de Avance de Sprint (Sprint Progress Reporter). |
+| **O — Objetivo** | Reescribir por completo el contenido del guión de la Iteración 2 para que ya no venda a STIRE como producto, sino que presente en 60 segundos el avance real de la semana: los entregables de la Clase 02 que efectivamente se trabajaron en esta sesión (bitácora de monitoreo, MODESEC Fase II y este pitch), manteniendo intactos la estructura de 4 bloques, el rango de 130–140 palabras y los 3 requisitos de lenguaje corporal/fonética. |
+| **C — Contexto** | Al revisar el borrador de la Iteración 2, el equipo indicó explícitamente: *"el pitch debe ser de acuerdo a lo que se hizo en la semana, es decir los entregables requeridos que trabajamos"*. Ante la ambigüedad de si esto significaba (a) un pitch de producto más honesto sobre el alcance real, o (b) un pitch enteramente distinto sobre el sprint, se preguntó directamente al equipo — que confirmó la opción (b). Los nombres de los 4 bloques (Hook, Problem, Solution & Value Prop, Tech Stack & CTA) son fijos por la guía de la rúbrica y no pueden cambiarse, aunque el contenido dentro de cada uno sí. |
+| **A — Acción** | 1) Hook: reemplazar el dato de impacto sobre el olvido estudiantil por la ausencia de los 3 entregables al inicio de la semana. 2) Problem: reemplazar la brecha de retroalimentación educativa por el riesgo real de que un buen backend/frontend quede invisible sin bitácora, diseño multimedial ni pitch. 3) Solution & Value Prop: nombrar explícitamente los 3 entregables trabajados y, dentro de MODESEC, los 5 componentes reales generados (mapa de contenidos, ventana estándar, fichas de 7 categorías, metáfora, mapa de navegación). 4) Tech Stack & CTA: sustituir el stack de software (NestJS/TypeORM/MySQL) por el "stack" metodológico realmente usado esta semana para producir los entregables (Claude Code + método de prompting ROCAS iterado). 5) Recalcular el conteo de palabras al rango exigido y volver a anclar las 3 pautas de lenguaje corporal y la tabla fonética a las frases nuevas. |
+| **S — Salida** | Reemplazar la sección 1 (guión) y la tabla de la sección 2 (fonética) de `docs/PITCH_EN.md`, re-anclar la sección 3 (lenguaje corporal) a los nuevos momentos del guión, y agregar esta Iteración 3 a la sección 4 sin borrar el historial de las Iteraciones 1 y 2. |
+
+**Resultado obtenido (resumen):** el guión final de 140 palabras (dentro de 130–140) que se
+documenta en las secciones 1 a 3 de este archivo — un pitch de avance de sprint sobre los 3
+entregables reales de esta sesión, con la misma estructura de 4 bloques y el mismo rigor de
+honestidad documental del resto del proyecto.
 
 ---
 
