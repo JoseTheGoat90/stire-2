@@ -28,6 +28,14 @@ Construida con **NestJS + TypeORM + MariaDB**, la arquitectura sigue principios 
 
 Para el índice completo de documentación: [`docs/README.md`](./docs/README.md)
 
+### 🎓 Entregables Académicos — Clase 02 (DDSE3)
+
+| Documento | Contenido |
+|-----------|-----------|
+| 📊 [MONITOREO_SEMANAL.md](./MONITOREO_SEMANAL.md) | Bitácora de seguimiento del equipo: roles, avances del sprint, evidencia de prompts y cuellos de botella. |
+| 🎨 [docs/05_MODESEC_FASE_II.md](./docs/05_MODESEC_FASE_II.md) | Diseño multimedial: diagrama de contenidos, ventana estándar, fichas MODESEC, guía de metáforas y mapa de navegación. |
+| 🎤 [docs/PITCH_EN.md](./docs/PITCH_EN.md) | Pitch de producto de 60 segundos en inglés, con guión, fonética y evidencia del prompt ROCAS. |
+
 ---
 
 ## 🏗️ Stack Tecnológico
