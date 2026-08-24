@@ -61,11 +61,12 @@ lo cual se documentó como cuello de botella real (ver §3).
 
 #### Prompt 2 — Generación de `docs/PITCH_EN.md` (Entregable 3)
 
-Documentado en detalle, **incluyendo sus tres iteraciones** (borrador inicial de ~118 palabras
-fuera de rango; refinamiento a 132 palabras con tabla fonética y pautas de lenguaje corporal; y
-una tercera iteración real, disparada por retroalimentación directa del equipo, que reescribió
-el guión de "pitch de producto STIRE" a "pitch de avance de sprint" sobre los entregables
-efectivamente trabajados esta semana), directamente en `docs/PITCH_EN.md` §4 — no se duplica
+Documentado en detalle, **incluyendo sus cuatro iteraciones** (borrador inicial de ~118 palabras
+fuera de rango; refinamiento a 132 palabras con tabla fonética y pautas de lenguaje corporal;
+una tercera iteración que reescribió el guión de "pitch de producto STIRE" a "pitch de avance de
+sprint"; y una cuarta iteración que lo simplificó al máximo, quitando el marco de "carencia" y
+el cierre abierto a preguntas — las dos últimas disparadas por retroalimentación directa y real
+del equipo, no planeadas de antemano), directamente en `docs/PITCH_EN.md` §4 — no se duplica
 aquí para evitar desincronización entre ambos documentos. Ver
 [`docs/PITCH_EN.md`](./docs/PITCH_EN.md#4-evidencia-del-prompt-rocas-y-sus-iteraciones).
 

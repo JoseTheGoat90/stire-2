@@ -9,37 +9,37 @@ Estructura obligatoria en 4 bloques: **Hook (0–10s) · Problem (10–25s) · S
 (25–45s) · Tech Stack & CTA (45–60s)**. Marca de bloque incluida como comentario en el bloque de
 código para facilitar el ensayo con cronómetro.
 
-> **Enfoque de esta versión:** por decisión explícita del equipo, este pitch **no vende STIRE
-> como producto** — presenta el **avance real de esta semana de Clase 02**: los tres entregables
-> que se trabajaron (bitácora de monitoreo, diseño multimedial MODESEC Fase II, y este mismo
-> pitch), tal como quedaron documentados en el repositorio. Ver Iteración 3 en la sección 4 para
-> el prompt que produjo este cambio de enfoque.
+> **Enfoque de esta versión:** por decisión explícita del equipo, este pitch **describe, de la
+> forma más simple posible, lo que el equipo hizo esta semana** — sin enmarcarlo como una carencia
+> ("nos faltaba X") y sin cerrar con una invitación abierta a preguntas. Es un reporte directo de
+> tres entregables completados, punto. Ver Iteración 4 en la sección 4 para el prompt que produjo
+> este ajuste.
 
 ```
 [HOOK — 0:00–0:10]
-This week, STIRE's backend and frontend were solid — but three required
-deliverables for Class 02 didn't exist yet.
+This week our team completed three deliverables for STIRE's Class 02
+sprint: a monitoring log, a multimedia design document, and this pitch.
 
 [PROBLEM — 0:10–0:25]
-No weekly monitoring log, no multimedia design for the interface, and no
-English pitch to defend the project out loud. Without those, a great
-backend stays invisible — to the instructor, and to the team itself.
+Class 02 required three concrete things from every team this sprint: a
+weekly monitoring log, a multimedia interface design following MODESEC,
+and a short English pitch presenting the work — no more, no less.
 
 [SOLUTION & VALUE PROP — 0:25–0:45]
-So this sprint we closed that gap. We wrote a monitoring log tracking
-roles, progress, and blockers. We designed MODESEC Phase Two: a content
-map, a standard window, seven-category window sheets, a visual metaphor,
-and a navigation map — all derived from the real code, not invented. And
-we wrote this pitch.
+We delivered all three. The monitoring log tracks our roles, our weekly
+progress, and our blockers. The MODESEC document maps STIRE's content
+hierarchy into three modules, defines its standard window, covers six
+screens across the seven MODESEC categories, proposes a guiding metaphor,
+and charts its full navigation map.
 
 [TECH STACK & CTA — 0:45–0:60]
-Using Claude Code and the ROCAS prompting method, iterated twice for
-precision. Three deliverables, zero invented features. Ask us anything
-about STIRE — we can back every claim with a line of code.
+Every document was built with Claude Code, using the ROCAS prompting
+method through three iterations for precision. Three deliverables, one
+sprint, one team — STIRE's Class 02 work, done.
 ```
 
-**Conteo de palabras:** 140 palabras (dentro del rango 130–140 exigido, límite superior).
-**Duración estimada:** 60 s a un ritmo de ~140 palabras/minuto, ritmo natural de presentación oral.
+**Conteo de palabras:** 133 palabras (dentro del rango 130–140 exigido).
+**Duración estimada:** 60 s a un ritmo de ~133 palabras/minuto, ritmo natural de presentación oral.
 
 ---
 
@@ -56,32 +56,33 @@ aproximada, no IPA estricto, pensada para hispanohablantes presentando en inglé
 | **ROCAS** | /ˈroʊkɑːs/ — "RÓU-kas" | Se lee como una palabra (no letra por letra); el acento cae en la primera sílaba. |
 | **Claude** | /klɔːd/ — "cloud" sin la U final, rima con *applaud* | Nombre propio de la herramienta de IA; nunca "cla-U-de". |
 | **Sprint** | /sprɪnt/ — "esprínt" | La S inicial se pronuncia junto con la P, sin vocal intermedia como en español. |
-| **Invented** | /ɪnˈvɛntɪd/ — "in-VÉN-tid" | Acento en la segunda sílaba; la terminación "-ed" suena como "id", no como "ed" fuerte. |
-| **Deliverables** | /dɪˈlɪvərəbəlz/ — "di-LÍ-ver-a-bulz" | Palabra larga y frecuente en el guión; ensayarla aparte antes de presentar. |
+| **Deliverables** | /dɪˈlɪvərəbəlz/ — "di-LÍ-ver-a-bulz" | Palabra larga y muy frecuente en el guión; ensayarla aparte antes de presentar. |
+| **Hierarchy** | /ˈhaɪərɑːrki/ — "JÁI-er-ar-ki" | La H inicial sí se pronuncia (aspirada), a diferencia del español. |
+| **Iterations** | /ɪtəˈreɪʃənz/ — "it-a-RÉI-shons" | Acento en la tercera sílaba; la "-tion" suena "shon", no "sion". |
 
 ---
 
 ## 3. Pautas de Lenguaje Corporal (3 obligatorias)
 
-1. **Gesto de tres dedos en "three required deliverables"** (Hook) y repetirlo idéntico en
-   "Three deliverables, zero invented features" (cierre del último bloque): el mismo gesto
-   numérico abre y cierra el pitch, dándole un arco visual coherente de 60 segundos.
-2. **Palma abierta y gesto de "cerrar un círculo" en "closed that gap"** (inicio del bloque de
-   Solución): un gesto de las dos manos uniéndose visualiza literalmente que la brecha del
-   Problema quedó resuelta, justo en el cambio de tono de la presentación.
-3. **Ritmo más lento y contacto visual directo en "not invented"** (bloque de Solución): bajar
-   la velocidad y sostener la mirada en esa frase específica comunica la seriedad de la promesa
-   de honestidad documental, el argumento central de credibilidad del pitch.
+1. **Gesto de tres dedos en "three deliverables"** (Hook) y repetirlo idéntico en "Three
+   deliverables, one sprint, one team" (cierre): el mismo gesto numérico abre y cierra el pitch,
+   dándole un arco visual coherente de 60 segundos sin necesidad de palabras extra.
+2. **Asentir con la cabeza en "no more, no less"** (final del Problem): un gesto corto y firme
+   comunica que la lista de tres entregables está cerrada — no invita a pensar que falta algo
+   más por mencionar.
+3. **Bajar el ritmo y sostener la mirada en la palabra final "done"** (cierre del pitch): en
+   lugar de una pregunta abierta, la última palabra se dice más despacio y con contacto visual
+   directo, funcionando como un punto final claro, no como un gancho para más preguntas.
 
 ---
 
 ## 4. Evidencia del Prompt ROCAS y sus Iteraciones
 
-Conforme a la rúbrica (20 % de la nota depende de esta evidencia), se documentan **tres
+Conforme a la rúbrica (20 % de la nota depende de esta evidencia), se documentan **cuatro
 iteraciones** del prompt usado con Claude Code para generar y refinar este pitch — no solo la
-versión final. La Iteración 3 no fue planeada de antemano: surgió de una corrección real del
-equipo después de revisar el borrador de las Iteraciones 1 y 2, lo cual se documenta tal cual
-ocurrió, como exige la rúbrica.
+versión final. Las Iteraciones 3 y 4 no fueron planeadas de antemano: surgieron de correcciones
+reales del equipo después de revisar cada borrador, lo cual se documenta tal cual ocurrió, como
+exige la rúbrica.
 
 ### Iteración 1 — Prompt inicial (generación del borrador)
 
@@ -122,10 +123,24 @@ el resultado que se presentó al equipo para revisión.
 | **A — Acción** | 1) Hook: reemplazar el dato de impacto sobre el olvido estudiantil por la ausencia de los 3 entregables al inicio de la semana. 2) Problem: reemplazar la brecha de retroalimentación educativa por el riesgo real de que un buen backend/frontend quede invisible sin bitácora, diseño multimedial ni pitch. 3) Solution & Value Prop: nombrar explícitamente los 3 entregables trabajados y, dentro de MODESEC, los 5 componentes reales generados (mapa de contenidos, ventana estándar, fichas de 7 categorías, metáfora, mapa de navegación). 4) Tech Stack & CTA: sustituir el stack de software (NestJS/TypeORM/MySQL) por el "stack" metodológico realmente usado esta semana para producir los entregables (Claude Code + método de prompting ROCAS iterado). 5) Recalcular el conteo de palabras al rango exigido y volver a anclar las 3 pautas de lenguaje corporal y la tabla fonética a las frases nuevas. |
 | **S — Salida** | Reemplazar la sección 1 (guión) y la tabla de la sección 2 (fonética) de `docs/PITCH_EN.md`, re-anclar la sección 3 (lenguaje corporal) a los nuevos momentos del guión, y agregar esta Iteración 3 a la sección 4 sin borrar el historial de las Iteraciones 1 y 2. |
 
-**Resultado obtenido (resumen):** el guión final de 140 palabras (dentro de 130–140) que se
-documenta en las secciones 1 a 3 de este archivo — un pitch de avance de sprint sobre los 3
-entregables reales de esta sesión, con la misma estructura de 4 bloques y el mismo rigor de
-honestidad documental del resto del proyecto.
+**Resultado obtenido (resumen):** el guión de 140 palabras que reenfocó el pitch como avance de
+sprint sobre los 3 entregables reales, en vez de venta de producto. Este fue el resultado que se
+presentó al equipo para una segunda revisión.
+
+### Iteración 4 — Simplificación (quitar marco de "carencia" y cierre abierto)
+
+| Letra | Contenido del prompt |
+|---|---|
+| **R — Rol** | Mismo Redactor de Pitches Técnicos y Reportero de Avance de Sprint de la Iteración 3, ajustando el tono hacia uno más neutro y descriptivo. |
+| **O — Objetivo** | Simplificar el guión de la Iteración 3 al máximo, eliminando cualquier frase que enmarque el trabajo como una carencia previa ("didn't exist yet", "stays invisible") y cualquier cierre que invite a preguntas abiertas ("Ask us anything"), reemplazándolo por un cierre firme y declarativo. |
+| **C — Contexto** | El equipo revisó la Iteración 3 y pidió explícitamente: *"centra el pitch en lo que hicimos, lo mas basico posible, sin decir teniamos cosas faltantes y sin dejar abierto ni insitar a preguntas"*. La instrucción es clara y no requiere desambiguación: describir el trabajo hecho de la forma más simple posible, sin narrativa de "brecha" ni gancho de preguntas al final. |
+| **A — Acción** | 1) Hook: reemplazar "didn't exist yet" por una declaración neutra de que el equipo completó tres entregables. 2) Problem: reencuadrar de "qué nos faltaba" a "qué pedía la Clase 02" — un requisito, no una carencia. 3) Solution & Value Prop: mantener el detalle real de los tres entregables (incluyendo los 5 componentes de MODESEC) pero sin lenguaje de "cerrar una brecha". 4) Tech Stack & CTA: eliminar "Ask us anything" y cerrar con una declaración firme ("...work, done.") que no busque prolongar la conversación. 5) Volver a anclar la tabla fonética y las 3 pautas de lenguaje corporal a las frases nuevas, incluyendo un gesto específico para comunicar cierre (no apertura) en la palabra final. |
+| **S — Salida** | Reemplazar la sección 1 (guión), actualizar dos filas de la tabla de fonética de la sección 2, reescribir las 3 pautas de la sección 3, y agregar esta Iteración 4 a la sección 4. |
+
+**Resultado obtenido (resumen):** el guión final de 133 palabras (dentro de 130–140) que se
+documenta en las secciones 1 a 3 de este archivo — un reporte directo y sin adornos de los 3
+entregables completados esta semana, sin narrativa de carencia y con un cierre declarativo en
+vez de una invitación a preguntas.
 
 ---
 
